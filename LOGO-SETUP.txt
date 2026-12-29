@@ -1,0 +1,5 @@
+New logo files:
+- logo/3-point-traders-logo.webp (dedicated logo folder)
+- assets/logo.webp (asset copy)
+
+If the mirrored site's HTML references assets/logo.png, update that image path to assets/logo.webp or convert the supplied logo to PNG before upload. The supplied artwork is preserved as WEBP.

@@ -1,0 +1,1 @@
+Open index.html or upload the website files to your hosting root. The root index now redirects directly to gujarati.educationcommunity.store/index.html. HTTrack's default local-index page and cache/log files have been removed.
